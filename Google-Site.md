@@ -1,0 +1,1 @@
+We have started and published a [Google Site](https://sites.google.com/view/lacommunityresources/) as a first version of what a resource website could look like. If you can think of any ways in which this can be made better, let the team know! Feel free to create issues, start threads in the slack channel, or just message Angela. 
